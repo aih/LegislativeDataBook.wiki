@@ -1,6 +1,9 @@
 * What is legislative data?
 * Why legislative data?
 * Legislative Data, the ~~movie~~ vision
+* Legislative Date, a historical perspective
+    - Origins
+    - Evolution of Legal traditions
 * Legislative Data, the technology
 * Scope: what's in and what's out
     - **In**: Laws, bills, Congressional Records, Regulations, Court Opinions
@@ -22,3 +25,4 @@
     - Consolidation & Compilation 
     - Publishing 
 * Wherein You Participate in Creating Open Legislative Data Standards and Making the Lawmaking Process More Transparent, Democratic and Efficient
+* GLOSSARY OF TERMS
