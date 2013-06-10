@@ -10,7 +10,15 @@
 * Data Standards
     - Formal standards
     - Practical standards
-* Linked Data
+* Beyond Data
+    - Linking References
+    - Point-in-Time Law
+    - Ontologies
 * Internationalization
+    - Multilingual solutions
 * Best Practices
+    - Drafting 
+    - Amending 
+    - Consolidation & Compilation 
+    - Publishing 
 * Wherein You Participate in Creating Open Legislative Data Standards and Making the Lawmaking Process More Transparent, Democratic and Efficient
