@@ -1,7 +1,7 @@
 * What is legislative data?
 * Why legislative data?
 * Legislative Data, the ~~movie~~ vision
-* Legislative Date, a historical perspective
+* Legislative Data, a historical perspective
     - Origins
     - Evolution of Legal traditions
 * Legislative Data, the technology
@@ -17,6 +17,7 @@
     - Linking References
     - Point-in-Time Law
     - Ontologies
+    - Validation, Verification, and Authentication
 * Internationalization
     - Multilingual solutions
 * Best Practices
